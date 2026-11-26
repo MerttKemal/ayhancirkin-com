@@ -1,0 +1,14 @@
+RewriteEngine On
+
+# Eski sorgu parametreli URL'leri yeni sayfalara 301 yönlendir
+RewriteCond %{QUERY_STRING} pnum=36 [NC]
+RewriteRule ^$ /notlar.html? [R=301,L]
+
+RewriteCond %{QUERY_STRING} pnum=29 [NC]
+RewriteRule ^$ /whatsapp.html? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (Syf=3|Syf=5) [NC]
+RewriteRule ^$ /kitap.html? [R=301,L]
+
+RewriteCond %{QUERY_STRING} (SyfNmb=|Syf=|pnum=) [NC]
+RewriteRule ^$ /? [R=301,L]
