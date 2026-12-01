@@ -50,10 +50,12 @@
 
       <div class="header-actions">
         <button id="theme-toggle" class="icon-btn" type="button" aria-label="Temayı değiştir" aria-pressed="false">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="theme-icon icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="theme-icon icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
         <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="nav-mobile">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg class="menu-icon menu-icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg class="menu-icon menu-icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
     </div>
@@ -72,23 +74,23 @@
   <main id="icerik">
     <section class="hero">
       <div class="container">
-        <div class="hero-top-line mono">
+        <div class="hero-top-line mono hero-anim" style="--stagger:0">
           <span>İSTANBUL · EVDE BİREBİR &amp; ZOOM ONLINE</span>
           <span>STAR &amp; HABERTÜRK DVD SERİSİ (2007–2010)</span>
         </div>
 
         <div class="hero-grid">
           <div>
-            <h1>Fizikte ezber değil, <em>mantık:</em> 3 ayda TYT–AYT fizik.</h1>
-            <p class="hero-lead">
+            <h1 class="hero-anim" style="--stagger:1">Fizikte ezber değil, <em>mantık:</em> 3 ayda TYT–AYT fizik.</h1>
+            <p class="hero-lead hero-anim" style="--stagger:2">
               2007–2010 yıllarında Star ve Habertürk gazeteleriyle tüm Türkiye'ye DVD olarak dağıtılan ders anlatımlarının fizik öğretmeni <strong>Ayhan Çirkin</strong> ile birebir çalışma.
             </p>
-            <div class="btn-row">
+            <div class="btn-row hero-anim" style="--stagger:3">
               <a class="btn btn-primary" href="tel:+905357287571">Ara · 0535 728 75 71</a>
               <a class="btn btn-outline" href="https://wa.me/905357287571?text=Merhaba%20hocam%2C%20fizik%20%C3%B6zel%20ders%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan Yaz</a>
             </div>
 
-            <dl class="hero-stats">
+            <dl class="hero-stats hero-anim" style="--stagger:4">
               <div>
                 <dt>40 seans</dt>
                 <dd>Tarihli, takip edilebilir 3 aylık program</dd>
@@ -104,7 +106,7 @@
             </dl>
           </div>
 
-          <figure class="hero-figure">
+          <figure class="hero-figure hero-anim" style="--stagger:3">
             <img src="img/ayhanhoca-ogrenciler.jpg" alt="Ayhan Çirkin Hoca ve öğrencileri" width="510" height="383">
             <figcaption>
               <span>Ayhan Çirkin · Fizik Öğretmeni</span>
@@ -117,17 +119,17 @@
 
     <section id="programlar" class="section section-surface">
       <div class="container">
-        <div class="section-kicker mono">
+        <div class="section-kicker mono" data-reveal>
           <span><span class="num">01 /</span> PROGRAMLAR</span>
           <span>SINIRLI ÖĞRENCİ KONTENJANI</span>
         </div>
 
-        <div class="section-intro">
+        <div class="section-intro" data-reveal>
           <h2>İhtiyacına göre tek bir net plan.</h2>
           <p>İster tüm TYT–AYT fiziği 3 ayda sıfırdan bitir, ister sadece eksik olduğun birkaç konudan birebir ders al.</p>
         </div>
 
-        <article class="dossier">
+        <article class="dossier" data-reveal>
           <div>
             <span class="dossier-tag mono">01 · ANA PROGRAM</span>
             <h3>3 Ayda TYT–AYT Fizik Bitsin</h3>
@@ -149,36 +151,36 @@
           </dl>
         </article>
 
-        <div class="program-list">
-          <article class="program-row">
+        <div class="program-list" data-reveal-group>
+          <article class="program-row" data-reveal>
             <span class="program-num mono">02</span>
             <h3 class="program-title">Ara Sınıf Yaz Programı</h3>
             <p class="program-desc">Yaz döneminde haftada 4 saatle fizik konularını önden bitirin; okul zamanında yazılı ve deneme yükünü azaltın.</p>
             <a class="program-action" href="https://wa.me/905357287571?text=Merhaba%20hocam%2C%20Ara%20S%C4%B1n%C4%B1f%20Yaz%20Program%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi al →</a>
           </article>
 
-          <article class="program-row">
+          <article class="program-row" data-reveal>
             <span class="program-num mono">03</span>
             <h3 class="program-title">Eksik Konu &amp; Not Yükseltme</h3>
             <p class="program-desc">Kendinizi zayıf hissettiğiniz başlıkları tek tek seçerek sadece o konulardan birebir ders ve yazılı hazırlığı alın.</p>
             <a class="program-action" href="https://wa.me/905357287571?text=Merhaba%20hocam%2C%20eksik%20konu%20tamamlama%20dersi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi al →</a>
           </article>
 
-          <article class="program-row">
+          <article class="program-row" data-reveal>
             <span class="program-num mono">04</span>
             <h3 class="program-title">Zoom ile Online Özel Ders</h3>
             <p class="program-desc">İstanbul dışından veya ev rahatlığında canlı ekran paylaşımı, anlık soru çözümü ve dijital not takibiyle birebir ders.</p>
             <a class="program-action" href="https://wa.me/905357287571?text=Merhaba%20hocam%2C%20Zoom%20online%20%C3%B6zel%20ders%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi al →</a>
           </article>
 
-          <article class="program-row">
+          <article class="program-row" data-reveal>
             <span class="program-num mono">05</span>
             <h3 class="program-title">WhatsApp Soru Çözüm (09:00–24:00)</h3>
             <p class="program-desc">Çözemediğiniz soruların fotoğrafını gönderin, adım adım resimli çözümünü alın. 20 soruluk paketler, Türkiye'nin her yerinden.</p>
             <a class="program-action" href="whatsapp.html">Örnek çözümler →</a>
           </article>
 
-          <article class="program-row">
+          <article class="program-row" data-reveal>
             <span class="program-num mono">06</span>
             <h3 class="program-title">Eğitim Koçluğu &amp; Yoğun Kamp</h3>
             <p class="program-desc">Sınav öncesi hızlı toparlanma için 1 öğrenci 1 gün 10 saat kampı, çalışma takibi ve Halk Eğitim Merkezleri için gösteri dersleri.</p>
@@ -190,18 +192,18 @@
 
     <section id="mufredat" class="section">
       <div class="container">
-        <div class="section-kicker mono">
+        <div class="section-kicker mono" data-reveal>
           <span><span class="num">02 /</span> MÜFREDAT</span>
           <span>25 KONU · TYT &amp; AYT</span>
         </div>
 
-        <div class="section-intro">
+        <div class="section-intro" data-reveal>
           <h2>Baştan sona işlenen fizik başlıkları.</h2>
           <p>Konular tarihli programla sırayla bitirilir. Dilerseniz listeden sadece zorlandığınız başlıkları seçip ders talep edebilirsiniz.</p>
         </div>
 
-        <div class="syllabus-grid">
-          <div class="syllabus-col">
+        <div class="syllabus-grid" data-reveal-group>
+          <div class="syllabus-col" data-reveal>
             <h3>Mekanik &amp; Madde <span class="mono">01–14</span></h3>
             <ol>
               <li><span>01</span>Vektörler</li>
@@ -221,7 +223,7 @@
             </ol>
           </div>
 
-          <div class="syllabus-col">
+          <div class="syllabus-col" data-reveal>
             <h3>Elektrik &amp; Manyetizma <span class="mono">15–19</span></h3>
             <ol>
               <li><span>15</span>Elektrostatik</li>
@@ -232,7 +234,7 @@
             </ol>
           </div>
 
-          <div class="syllabus-col">
+          <div class="syllabus-col" data-reveal>
             <h3>Optik, Dalgalar &amp; Modern <span class="mono">20–25</span></h3>
             <ol>
               <li><span>20</span>Optik</li>
@@ -249,28 +251,28 @@
 
     <section class="section section-surface">
       <div class="container">
-        <div class="section-kicker mono">
+        <div class="section-kicker mono" data-reveal>
           <span><span class="num">03 /</span> ÇALIŞMA DÜZENİ</span>
           <span>4 ADIMDA TAKİP</span>
         </div>
 
-        <div class="method-grid">
-          <div class="method-step">
+        <div class="method-grid" data-reveal-group>
+          <div class="method-step" data-reveal>
             <span class="step-idx mono">ADIM 01</span>
             <h3>Tanışma dersi</h3>
             <p>Seviye tespiti yapılır, sınav hedefinize göre tarihli ders takvimi çıkarılır.</p>
           </div>
-          <div class="method-step">
+          <div class="method-step" data-reveal>
             <span class="step-idx mono">ADIM 02</span>
             <h3>Sade konu anlatımı</h3>
             <p>Konunun mantığı anlaşılır örneklerle oturur; ezbere değil yoruma odaklanılır.</p>
           </div>
-          <div class="method-step">
+          <div class="method-step" data-reveal>
             <span class="step-idx mono">ADIM 03</span>
             <h3>100 soruluk ödev</h3>
             <p>Her konu sonunda 100 soruluk test verilir; yapılamayanlar birlikte çözülür.</p>
           </div>
-          <div class="method-step">
+          <div class="method-step" data-reveal>
             <span class="step-idx mono">ADIM 04</span>
             <h3>Formül penceresi</h3>
             <p>Konu bitiminde özet çıkarılır, hediye tekrar kitabıyla kalıcılık sağlanır.</p>
@@ -281,13 +283,13 @@
 
     <section id="yorumlar" class="section">
       <div class="container">
-        <div class="section-kicker mono">
+        <div class="section-kicker mono" data-reveal>
           <span><span class="num">04 /</span> ÖĞRENCİ YORUMLARI</span>
           <span>ESKİ MESAJ PANOSUNDAN GERÇEK NOTLAR</span>
         </div>
 
         <div class="quotes-layout">
-          <figure class="quote-lead">
+          <figure class="quote-lead" data-reveal>
             <blockquote>
               “Harika bir anlatımınız vardı, bir daha da sizin gibi fizik öğreten olmadı bana. Şimdi Kocaeli Üniversitesi Endüstri Mühendisliği son sınıftayım, katkınız çok büyük.”
             </blockquote>
@@ -297,20 +299,20 @@
             </figcaption>
           </figure>
 
-          <div class="quote-stack">
-            <figure class="quote-item">
+          <div class="quote-stack" data-reveal-group>
+            <figure class="quote-item" data-reveal>
               <blockquote>“Sizden ders dinleyene kadar fizikten nefret ederdim. TM mezunuyum, temel açığımı Ayhan Hoca ile kapattım; şimdi yurt dışında Bilgisayar Mühendisliği okuyorum.”</blockquote>
               <figcaption><strong>Serkan</strong> · Üniversite öğrencisi (2011)</figcaption>
             </figure>
-            <figure class="quote-item">
+            <figure class="quote-item" data-reveal>
               <blockquote>“Fizik öğretmeniyim, derse gitmeden önce sizi dinleyip öyle anlatıyorum. Ders notlarınız ve anlatımınız çok değerli.”</blockquote>
               <figcaption><strong>Azzem Özçelik</strong> · Fizik öğretmeni (2017)</figcaption>
             </figure>
-            <figure class="quote-item">
+            <figure class="quote-item" data-reveal>
               <blockquote>“12. sınıftayım, tüm yaz derslerinizi dinledim ve fizik konularım bitti. Konu anlatımı, şekil ve yorum gerçekten harika.”</blockquote>
               <figcaption><strong>Ayşenur Kızıl</strong> · 12. sınıf öğrencisi (2011)</figcaption>
             </figure>
-            <figure class="quote-item">
+            <figure class="quote-item" data-reveal>
               <blockquote>“2007'de çevrimiçi bir ders yapmıştık, itme-momentum anlatmıştınız; ertesi gün sınavımdan geçer not almıştım, sağ olun.”</blockquote>
               <figcaption><strong>M. Kanat</strong> · Eski öğrenci (2021)</figcaption>
             </figure>
@@ -321,35 +323,35 @@
 
     <section class="section section-surface">
       <div class="container">
-        <div class="section-kicker mono">
+        <div class="section-kicker mono" data-reveal>
           <span><span class="num">05 /</span> KAYNAKLAR</span>
           <span>DERS NOTLARI &amp; KİTABIM</span>
         </div>
 
-        <div class="resources-grid">
-          <div>
+        <div class="resources-grid" data-reveal-group>
+          <div data-reveal>
             <h2>Ders notlarımdan bazıları</h2>
             <p>Konu özetleri, şemalar ve çözüm notlarından örnekler. Tüm 9 görseli tam boyutta inceleyebilirsiniz.</p>
             <div class="notes-strip">
-              <a href="notlar.html"><img src="img/notlar/not-1.jpg" alt="Fizik ders notu örneği 1" loading="lazy"></a>
-              <a href="notlar.html"><img src="img/notlar/not-2.jpg" alt="Fizik ders notu örneği 2" loading="lazy"></a>
-              <a href="notlar.html"><img src="img/notlar/not-3.jpg" alt="Fizik ders notu örneği 3" loading="lazy"></a>
+              <a href="notlar.html"><img src="img/notlar/not-1.jpg" alt="Fizik ders notu örneği 1" width="510" height="680" loading="lazy"></a>
+              <a href="notlar.html"><img src="img/notlar/not-2.jpg" alt="Fizik ders notu örneği 2" width="510" height="680" loading="lazy"></a>
+              <a href="notlar.html"><img src="img/notlar/not-3.jpg" alt="Fizik ders notu örneği 3" width="510" height="680" loading="lazy"></a>
             </div>
             <a class="program-action" href="notlar.html">Tüm ders notlarını aç (9 görsel) →</a>
           </div>
 
-          <aside class="book-panel">
+          <aside class="book-panel" data-reveal>
             <div>
-              <span class="mono" style="color:var(--accent-text);font-weight:700;">ÜCRETSİZ PDF KİTAP</span>
-              <h3 style="margin-top:8px;">Kur'an-ı Kerim'de Ayetlerle Zaman Kavramı</h3>
+              <span class="mono eyebrow">ÜCRETSİZ PDF KİTAP</span>
+              <h3 class="mt-2">Kur'an-ı Kerim'de Ayetlerle Zaman Kavramı</h3>
               <p>Ayhan Hoca ile Sohbetler — ilk kitabımı doğrudan PDF olarak indirip okuyabilirsiniz.</p>
             </div>
             <div>
-              <div class="book-meta" style="margin-bottom:18px;">
-                <img src="img/ayhan-hoca.jpg" alt="Ayhan Çirkin" loading="lazy">
-                <span class="mono" style="color:var(--muted);">AYHAN ÇİRKİN<br>PDF · 90 KB</span>
+              <div class="book-meta mb-4">
+                <img src="img/ayhan-hoca.jpg" alt="Ayhan Çirkin" width="450" height="600" loading="lazy">
+                <span class="mono muted-text">AYHAN ÇİRKİN<br>PDF · 90 KB</span>
               </div>
-              <div class="btn-row" style="margin-top:0;">
+              <div class="btn-row mt-0">
                 <a class="btn btn-primary btn-sm" href="dosyalar/kuran-i-kerimde-ayetlerle-zaman-kavrami-ayhan-cirkin.pdf" download>PDF İndir</a>
                 <a class="btn btn-outline btn-sm" href="kitap.html">Kitap Sayfası</a>
               </div>
@@ -361,18 +363,18 @@
 
     <section id="iletisim" class="section">
       <div class="container">
-        <div class="section-kicker mono">
+        <div class="section-kicker mono" data-reveal>
           <span><span class="num">06 /</span> İLETİŞİM &amp; SIK SORULANLAR</span>
           <span>İSTANBUL · TÜRKİYE GENELİ</span>
         </div>
 
-        <div class="closing-grid">
-          <div class="contact-card">
-            <span class="mono" style="color:var(--accent-text);font-weight:700;">DOĞRUDAN ULAŞIN</span>
-            <h2 style="margin-top:8px;">Tanışma dersi için arayın.</h2>
+        <div class="closing-grid" data-reveal-group>
+          <div class="contact-card" data-reveal>
+            <span class="mono eyebrow">DOĞRUDAN ULAŞIN</span>
+            <h2 class="mt-2">Tanışma dersi için arayın.</h2>
             <p>Kayıtlar sınırlı sayıda öğrenciyle açılıyor. Telefonla görüşebilir veya WhatsApp'tan mesaj bırakabilirsiniz.</p>
             <a class="contact-phone" href="tel:+905357287571">0535 728 75 71</a>
-            <div class="btn-row" style="margin-top:0;">
+            <div class="btn-row mt-0">
               <a class="btn btn-primary" href="tel:+905357287571">Hemen Ara</a>
               <a class="btn btn-whatsapp" href="https://wa.me/905357287571?text=Merhaba%20hocam%2C%20fizik%20%C3%B6zel%20ders%20i%C3%A7in%20g%C3%B6r%C3%BC%C5%9Fmek%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan Yaz</a>
             </div>
@@ -383,7 +385,7 @@
             </ul>
           </div>
 
-          <div>
+          <div data-reveal>
             <h3>Merak edilenler</h3>
             <div class="faq-list">
               <details class="faq-item">
