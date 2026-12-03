@@ -1,5 +1,43 @@
-// Tema, kaydırılan başlık, mobil çekmece, scroll-reveal, yıl ve lightbox
+// Eski URL yönlendirmeleri, tema, kaydırılan başlık, mobil çekmece, scroll-reveal, yıl ve lightbox
 (function () {
+  // Eski sorgu parametreli URL yönlendirmeleri (.htaccess karşılığı)
+  if (window.location.search) {
+    const params = new URLSearchParams(window.location.search);
+    const lower = new Map();
+    for (const [k, v] of params.entries()) {
+      lower.set(k.toLowerCase(), v);
+    }
+    const pnum = lower.get('pnum');
+    const syf = lower.get('syf');
+    const isHome = /\/(?:index\.html)?$/i.test(window.location.pathname);
+
+    if (isHome && pnum === '36') {
+      window.location.replace('notlar.html');
+      return;
+    }
+    if (isHome && pnum === '29') {
+      window.location.replace('whatsapp.html');
+      return;
+    }
+    if (isHome && (syf === '3' || syf === '5')) {
+      window.location.replace('kitap.html');
+      return;
+    }
+    if (lower.has('syfnmb') || lower.has('syf') || lower.has('pnum')) {
+      for (const key of Array.from(params.keys())) {
+        const lk = key.toLowerCase();
+        if (lk === 'syfnmb' || lk === 'syf' || lk === 'pnum') {
+          params.delete(key);
+        }
+      }
+      const cleanQuery = params.toString();
+      const cleanUrl = window.location.pathname + (cleanQuery ? `?${cleanQuery}` : '') + window.location.hash;
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', cleanUrl);
+      }
+    }
+  }
+
   const root = document.documentElement;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
