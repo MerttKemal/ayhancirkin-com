@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /login.html
 Sitemap: https://ayhancirkin.com/sitemap.xml

@@ -33,6 +33,9 @@
   const normalizePage = (p) => {
     const clean = (p || '/').replace(/\/+$/, '') || '/';
     if (clean === '/' || clean.toLowerCase() === '/index.html') return '/';
+    if (/^\/istanbul-fizik-ozel-ders(?:\.html)?$/i.test(clean)) return '/istanbul-fizik-ozel-ders.html';
+    if (/^\/tyt-ayt-fizik-ozel-ders(?:\.html)?$/i.test(clean)) return '/tyt-ayt-fizik-ozel-ders.html';
+    if (/^\/online-fizik-ozel-ders(?:\.html)?$/i.test(clean)) return '/online-fizik-ozel-ders.html';
     if (/^\/notlar(?:\.html)?$/i.test(clean)) return '/notlar.html';
     if (/^\/whatsapp(?:\.html)?$/i.test(clean)) return '/whatsapp.html';
     if (/^\/kitap(?:\.html)?$/i.test(clean)) return '/kitap.html';

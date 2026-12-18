@@ -11,7 +11,12 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ayhancirkin.com/">
   <meta property="og:image" content="https://ayhancirkin.com/img/ayhanhoca-ogrenciler.jpg">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Ayhan Çirkin Fizik Özel Ders">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fizikten Türkiye'de Bir Ekol | İstanbul – Ayhan Çirkin">
+  <meta name="twitter:description" content="3 ayda TYT-AYT fizik programı, birebir ve online özel ders, WhatsApp soru çözüm.">
+  <meta name="twitter:image" content="https://ayhancirkin.com/img/ayhanhoca-ogrenciler.jpg">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23EA580C'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='16' fill='%23fff'%3EA%C3%87%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,12 +25,88 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    "name": "Ayhan Çirkin Fizik Özel Ders",
-    "url": "https://ayhancirkin.com/",
-    "telephone": "+905357287571",
-    "areaServed": "İstanbul, Türkiye",
-    "founder": { "@type": "Person", "name": "Ayhan Çirkin", "jobTitle": "Fizik Öğretmeni" }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://ayhancirkin.com/#website",
+        "url": "https://ayhancirkin.com/",
+        "name": "Ayhan Çirkin Fizik Özel Ders",
+        "inLanguage": "tr-TR"
+      },
+      {
+        "@type": ["EducationalOrganization", "LocalBusiness"],
+        "@id": "https://ayhancirkin.com/#organization",
+        "name": "Ayhan Çirkin Fizik Özel Ders",
+        "url": "https://ayhancirkin.com/",
+        "image": "https://ayhancirkin.com/img/ayhanhoca-ogrenciler.jpg",
+        "telephone": "+905357287571",
+        "areaServed": "İstanbul, Türkiye",
+        "availableLanguage": "tr",
+        "founder": {
+          "@type": "Person",
+          "name": "Ayhan Çirkin",
+          "jobTitle": "Fizik Öğretmeni"
+        }
+      },
+      {
+        "@type": "Course",
+        "@id": "https://ayhancirkin.com/#course-tyt-ayt",
+        "name": "3 Ayda TYT–AYT Fizik Özel Ders Programı",
+        "description": "10, 11 ve 12. sınıf öğrencileri için tüm fizik müfredatını baştan sona bitiren 40 seanslık, haftada 2 gün uygulanan birebir özel ders programı.",
+        "provider": {
+          "@id": "https://ayhancirkin.com/#organization"
+        },
+        "inLanguage": "tr",
+        "educationalLevel": "Lise (10, 11 ve 12. sınıf)",
+        "url": "https://ayhancirkin.com/tyt-ayt-fizik-ozel-ders.html"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ayhancirkin.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Dersler nerede yapılıyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "İstanbul içinde öğrencinin evinde birebir yüz yüze ders yapılıyor. İstanbul dışından veya online tercih eden öğrencilerle Zoom üzerinden canlı ders işleniyor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bir ders (seans) ne kadar sürüyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bir seans 2 saattir. 3 ayda TYT–AYT fizik programı haftada 2 gün, toplam 40 seans olarak planlanır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ders ücretleri nasıl belirleniyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ücretler seçilen programa, yüz yüze veya online tercihine ve seans sayısına göre değişir. Güncel bilgi için telefonla ya da WhatsApp'tan sorabilirsiniz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "10. sınıf veya ara sınıf öğrencileri katılabilir mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. 10. sınıf öğrencileri 3 aylık programa katılıp fizik konularını erken bitirebilir; 11 ve 12. sınıfta büyük zaman kazanır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sadece eksik olduğum birkaç konudan ders alabilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Elektrik, optik veya mekanik gibi zayıf hissettiğiniz başlıkları seçip sadece o konular için birebir ders alabilirsiniz."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -34,7 +115,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">
+      <a class="brand" href="/">
         <span class="brand-dot" aria-hidden="true"></span>Ayhan Çirkin
         <span class="brand-tag">Fizik · İstanbul</span>
       </a>
@@ -108,7 +189,7 @@
           </div>
 
           <figure class="hero-figure hero-anim" style="--stagger:3">
-            <img src="img/ayhanhoca-ogrenciler.jpg" alt="Ayhan Çirkin Hoca ve öğrencileri" width="510" height="383">
+            <img src="img/ayhanhoca-ogrenciler.jpg" alt="Ayhan Çirkin Hoca ve öğrencileri" width="510" height="383" fetchpriority="high">
             <figcaption>
               <span>Ayhan Çirkin · Fizik Öğretmeni</span>
               <a class="mono" href="kitap.html">KİTABIMI İNDİR →</a>
@@ -139,6 +220,7 @@
             </p>
             <div class="btn-row">
               <a class="btn btn-primary btn-sm" href="https://wa.me/905357287571?text=Merhaba%20hocam%2C%203%20Ayda%20TYT-AYT%20Fizik%20program%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Program Detayı İste</a>
+              <a class="btn btn-outline btn-sm" href="tyt-ayt-fizik-ozel-ders.html">Program Sayfası</a>
               <a class="btn btn-outline btn-sm" href="#mufredat">25 Konuyu Gör</a>
             </div>
           </div>
@@ -171,7 +253,7 @@
             <span class="program-num mono">04</span>
             <h3 class="program-title">Zoom ile Online Özel Ders</h3>
             <p class="program-desc">İstanbul dışından veya ev rahatlığında canlı ekran paylaşımı, anlık soru çözümü ve dijital not takibiyle birebir ders.</p>
-            <a class="program-action" href="https://wa.me/905357287571?text=Merhaba%20hocam%2C%20Zoom%20online%20%C3%B6zel%20ders%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi al →</a>
+            <a class="program-action" href="online-fizik-ozel-ders.html">Online ders detayları →</a>
           </article>
 
           <article class="program-row" data-reveal>
@@ -334,9 +416,9 @@
             <h2>Ders notlarımdan bazıları</h2>
             <p>Konu özetleri, şemalar ve çözüm notlarından örnekler. Tüm 9 görseli tam boyutta inceleyebilirsiniz.</p>
             <div class="notes-strip">
-              <a href="notlar.html"><img src="img/notlar/not-1.jpg" alt="Fizik ders notu örneği 1" width="510" height="680" loading="lazy"></a>
-              <a href="notlar.html"><img src="img/notlar/not-2.jpg" alt="Fizik ders notu örneği 2" width="510" height="680" loading="lazy"></a>
-              <a href="notlar.html"><img src="img/notlar/not-3.jpg" alt="Fizik ders notu örneği 3" width="510" height="680" loading="lazy"></a>
+              <a href="notlar.html"><img src="img/notlar/not-1.jpg" alt="Elektrostatik — düşey ve açılı ipli yük problemleri ders notu" width="510" height="680" loading="lazy"></a>
+              <a href="notlar.html"><img src="img/notlar/not-2.jpg" alt="Elektriksel kuvvet — kareli ve açılı sorular pratik çözüm notu" width="510" height="680" loading="lazy"></a>
+              <a href="notlar.html"><img src="img/notlar/not-3.jpg" alt="Elektriksel kuvvet — kareli düzlemde yük oranı örnek çözümleri" width="510" height="680" loading="lazy"></a>
             </div>
             <a class="program-action" href="notlar.html">Tüm ders notlarını aç (9 görsel) →</a>
           </div>
@@ -380,7 +462,7 @@
               <a class="btn btn-whatsapp" href="https://wa.me/905357287571?text=Merhaba%20hocam%2C%20fizik%20%C3%B6zel%20ders%20i%C3%A7in%20g%C3%B6r%C3%BC%C5%9Fmek%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan Yaz</a>
             </div>
             <ul class="contact-details">
-              <li><strong>Ders yeri:</strong> İstanbul'da öğrenci evi (birebir) veya Zoom</li>
+              <li><strong>Ders yeri:</strong> <a href="istanbul-fizik-ozel-ders.html">İstanbul'da öğrenci evi (birebir)</a> veya <a href="online-fizik-ozel-ders.html">Zoom</a></li>
               <li><strong>WhatsApp soru çözüm:</strong> Her gün 09:00 – 24:00</li>
               <li><strong>TikTok:</strong> ayhan çirkin</li>
             </ul>
@@ -419,10 +501,11 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-row">
-        <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span>Ayhan Çirkin</a>
+        <a class="brand" href="/"><span class="brand-dot" aria-hidden="true"></span>Ayhan Çirkin</a>
         <ul class="footer-nav">
-          <li><a href="#programlar">Programlar</a></li>
-          <li><a href="#mufredat">Müfredat</a></li>
+          <li><a href="istanbul-fizik-ozel-ders.html">İstanbul Özel Ders</a></li>
+          <li><a href="tyt-ayt-fizik-ozel-ders.html">TYT–AYT Programı</a></li>
+          <li><a href="online-fizik-ozel-ders.html">Online Ders</a></li>
           <li><a href="notlar.html">Ders Notları</a></li>
           <li><a href="whatsapp.html">WhatsApp Çözüm</a></li>
           <li><a href="kitap.html">Kitabım</a></li>

@@ -7,6 +7,9 @@
 
   const PAGE_LABELS = {
     '/': 'Ana Sayfa',
+    '/istanbul-fizik-ozel-ders.html': 'İstanbul Özel Ders',
+    '/tyt-ayt-fizik-ozel-ders.html': 'TYT–AYT Programı',
+    '/online-fizik-ozel-ders.html': 'Online Özel Ders',
     '/notlar.html': 'Ders Notları',
     '/whatsapp.html': 'WhatsApp Çözüm',
     '/kitap.html': 'Kitabım (PDF)',
@@ -446,7 +449,15 @@
 
     // Sayfalar
     const pagesMap = data.pages || {};
-    const knownOrder = ['/', '/notlar.html', '/whatsapp.html', '/kitap.html'];
+    const knownOrder = [
+      '/',
+      '/istanbul-fizik-ozel-ders.html',
+      '/tyt-ayt-fizik-ozel-ders.html',
+      '/online-fizik-ozel-ders.html',
+      '/notlar.html',
+      '/whatsapp.html',
+      '/kitap.html',
+    ];
     const extraPages = Object.keys(pagesMap).filter((k) => !knownOrder.includes(k));
     const pageRows = [...knownOrder, ...extraPages]
       .map((path) => ({
