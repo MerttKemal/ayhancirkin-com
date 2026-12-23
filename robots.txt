@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /login.html
+Disallow: /dosyalar/
 Sitemap: https://ayhancirkin.com/sitemap.xml
